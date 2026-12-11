@@ -1,5 +1,12 @@
 # DELTA ↔ WYE Converter (Rectangular ↔ Polar)
 
+> **New: EE Calc Suite (web app).** The [`web/`](web/) folder contains a React rewrite and major
+> expansion of this tool: complex Δ↔Y conversion with schematics, AC/DC and three-phase circuit
+> analysis with phasors, RC/RL/RLC transients, and a full transmission-line simulator (short /
+> nominal T / nominal π / distributed models, SIL, regulation, ABCD, Δ/Y transformers). It also has
+> unit selection, save/load, CSV/PDF export and dark mode. See [`web/README.md`](web/README.md);
+> run it with `cd web && npm install && npm run dev`.
+
 A simple GUI tool (Tkinter) to convert three-phase impedances between
 Delta (Δ) and Wye (Y) configurations. Accepts impedances in rectangular
 form (a±jb) and shows results in both rectangular (a±jb) and polar (a∠θ)
